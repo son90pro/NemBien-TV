@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url=""
 #EXTINF:-1 tvg-id="4ded06eddc37e7" tvg-name="18:00 29/11 Hải Phòng vs Viettel [BLV Sếu]" tvg-logo="https://static.flashscore.com/res/image/data/p0GH54Xg-K8WM297g.png" group-title="Bóng Đá",18:00 29/11 Hải Phòng vs Viettel [BLV Sếu]
-https://nembientv.com/live/4ded06eddc37e7/index.m3u8
+https://gn-live.saigon999.live/lavie/lavie@hnstream.m3u8
 #EXTINF:-1 tvg-id="8cae9f239fe28f" tvg-name="18:30 29/11 Udinese vs Fiorentina [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/AZBQMaYA-SYw7EcY6.png" group-title="Bóng Đá",18:30 29/11 Udinese vs Fiorentina [Blv Thanos]
-https://nembientv.com/live/8cae9f239fe28f/index.m3u8
+https://gn-live.saigon999.live/banhmi/banhmi@hnstream.m3u8
 #EXTINF:-1 tvg-id="2fd86a52d65c1e" tvg-name="19:00 29/11 Everton vs Liverpool [BLV Giàng A Rùa]" tvg-logo="https://static.flashscore.com/res/image/data/EwJqZUZA-bRmKmISE.png" group-title="Bóng Đá",19:00 29/11 Everton vs Liverpool [BLV Giàng A Rùa]
 https://nembientv.com/live/2fd86a52d65c1e/index.m3u8
 #EXTINF:-1 tvg-id="4bca00a9ed77b8" tvg-name="20:00 29/11 Valencia vs Osasuna [BLV Giàng A Voi]" tvg-logo="https://static.flashscore.com/res/image/data/Ioshoye5-MHrRLNUo.png" group-title="Bóng Đá",20:00 29/11 Valencia vs Osasuna [BLV Giàng A Voi]
@@ -15,11 +15,29 @@ https://nembientv.com/live/7d0fe7042ae406/index.m3u8
 https://nembientv.com/live/cf8afa9bc792d6/index.m3u8
 #EXTINF:-1 tvg-id="4b8a6b736d0c3a" tvg-name="23:30 29/11 Arsenal vs Manchester City [BLV Giàng A Rùa]" tvg-logo="https://static.flashscore.com/res/image/data/pfchdCg5-vcNAdtF9.png" group-title="Bóng Đá",23:30 29/11 Arsenal vs Manchester City [BLV Giàng A Rùa]
 https://nembientv.com/live/4b8a6b736d0c3a/index.m3u8
-#EXTINF:-1 tvg-id="5865cab0a39da5" tvg-name="14:00 29/11 Công an nhân dân vs Ninh Bình [BLV The Hulk]" tvg-logo="https://assets.football-logos.cc/logos/vietnam/700x700/cong-an-nhan-dan.4cf1c4ea.png" group-title="Bóng Chuyền",14:00 29/11 Công an nhân dân vs Ninh Bình [BLV The Hulk]
-https://nembientv.com/live/5865cab0a39da5/index.m3u8
-#EXTINF:-1 tvg-id="410aa1ad130822" tvg-name="16:30 29/11 Nữ Ninh Bình vs Nữ Thanh Hóa [BLV The Hulk]" tvg-logo="https://volleybox.net/media/upload/teams/big_1732513067X6U8F.png" group-title="Bóng Chuyền",16:30 29/11 Nữ Ninh Bình vs Nữ Thanh Hóa [BLV The Hulk]
-https://nembientv.com/live/410aa1ad130822/index.m3u8
+#EXTINF:-1 tvg-id="047f0e834b62db" tvg-name="00:30 30/11 Celta Vigo vs Villarreal [BLV Vision]" tvg-logo="https://static.flashscore.com/res/image/data/O2htOWDa-SOY3p1Si.png" group-title="Bóng Đá",00:30 30/11 Celta Vigo vs Villarreal [BLV Vision]
+https://nembientv.com/live/047f0e834b62db/index.m3u8
+#EXTINF:-1 tvg-id="5dbef5fff3cf32" tvg-name="01:30 30/11 Dortmund vs Bayer Leverkusen [BLV Thor ]" tvg-logo="https://static.flashscore.com/res/image/data/Yiq1eU9r-WrjrBuU2.png" group-title="Bóng Đá",01:30 30/11 Dortmund vs Bayer Leverkusen [BLV Thor ]
+https://nembientv.com/live/5dbef5fff3cf32/index.m3u8
+#EXTINF:-1 tvg-id="3cace529b3e248" tvg-name="02:45 30/11 Como vs Juventus [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/Cf5pQNyS-hpmw8K1h.png" group-title="Bóng Đá",02:45 30/11 Como vs Juventus [Blv Thanos]
+https://nembientv.com/live/3cace529b3e248/index.m3u8
+#EXTINF:-1 tvg-id="53a8cc87ec01e0" tvg-name="03:00 30/11 Real Sociedad vs Sevilla [BLV Vision]" tvg-logo="https://static.flashscore.com/res/image/data/QJraUAcM-vJb36ZBF.png" group-title="Bóng Đá",03:00 30/11 Real Sociedad vs Sevilla [BLV Vision]
+https://nembientv.com/live/53a8cc87ec01e0/index.m3u8
+#EXTINF:-1 tvg-id="4050e6a262233b" tvg-name="21:00 30/11 Ural vs Shinnik Yaroslavl [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/IZJF9UZA-WCLHJNjM.png" group-title="Bóng Đá",21:00 30/11 Ural vs Shinnik Yaroslavl [BLV The Hulk]
+https://nembientv.com/live/4050e6a262233b/index.m3u8
+#EXTINF:-1 tvg-id="233d6dad2a1ec2" tvg-name="23:00 30/11 Goztepe vs Trabzonspor [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/fiv9SEWg-OGqQfjL1.png" group-title="Bóng Đá",23:00 30/11 Goztepe vs Trabzonspor [Blv Thanos]
+https://nembientv.com/live/233d6dad2a1ec2/index.m3u8
+#EXTINF:-1 tvg-id="7e2ed558367de6" tvg-name="23:30 30/11 Fakel Voronezh vs Spartak Moscow [BLV Thor ]" tvg-logo="https://static.flashscore.com/res/image/data/6PxIDuxS-xS55LjqJ.png" group-title="Bóng Đá",23:30 30/11 Fakel Voronezh vs Spartak Moscow [BLV Thor ]
+https://nembientv.com/live/7e2ed558367de6/index.m3u8
 #EXTINF:-1 tvg-id="e266114e2b2bfa" tvg-name="19:00 29/11 Hà Nội  vs Sanest Khánh Hoà [BLV Vision]" tvg-logo="https://volleybox.net/media/upload/teams/1676300142dsM6v.png" group-title="Bóng Chuyền",19:00 29/11 Hà Nội  vs Sanest Khánh Hoà [BLV Vision]
 https://nembientv.com/live/e266114e2b2bfa/index.m3u8
 #EXTINF:-1 tvg-id="513842e4a2430f" tvg-name="21:00 29/11 Verona vs Trentino [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/4M9cIGh5-dnJZkoij.png" group-title="Bóng Chuyền",21:00 29/11 Verona vs Trentino [BLV The Hulk]
 https://nembientv.com/live/513842e4a2430f/index.m3u8
+#EXTINF:-1 tvg-id="5be5834cfa7acf" tvg-name="14:00 30/11 Nữ Tây Ninh vs Nữ Quân đội [BLV Vision]" tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/3/35/Logo_t%E1%BB%89nh_T%C3%A2y_Ninh.svg/500px-Logo_t%E1%BB%89nh_T%C3%A2y_Ninh.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail&_=20231230194023" group-title="Bóng Chuyền",14:00 30/11 Nữ Tây Ninh vs Nữ Quân đội [BLV Vision]
+https://nembientv.com/live/5be5834cfa7acf/index.m3u8
+#EXTINF:-1 tvg-id="01cf45bbb719cb" tvg-name="16:30 30/11 Vĩnh Long vs Quân đội [BLV The Hulk]" tvg-logo="https://volleybox.net/media/upload/teams/16154059850KJzo.png" group-title="Bóng Chuyền",16:30 30/11 Vĩnh Long vs Quân đội [BLV The Hulk]
+https://nembientv.com/live/01cf45bbb719cb/index.m3u8
+#EXTINF:-1 tvg-id="dc4ac8b6b829ee" tvg-name="19:00 30/11 Nữ TP.HCM vs Nữ Thanh Hóa [Blv Thanos]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkLibm4FWRCXf4SiMWldjJvCGDSGixmAKsPaToUOhxxQ&s=10" group-title="Bóng Chuyền",19:00 30/11 Nữ TP.HCM vs Nữ Thanh Hóa [Blv Thanos]
+https://nembientv.com/live/dc4ac8b6b829ee/index.m3u8
+#EXTINF:-1 tvg-id="61c42b58eff0fa" tvg-name="23:30 30/11 Rzeszow vs GKS Katowice [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/OIMXc1Fa-ngJXUrWi.png" group-title="Bóng Chuyền",23:30 30/11 Rzeszow vs GKS Katowice [BLV The Hulk]
+https://nembientv.com/live/61c42b58eff0fa/index.m3u8
