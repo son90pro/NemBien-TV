@@ -1,12 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="dcf6d39701a4c3" tvg-name="00:00 06/12 Frosinone vs Inter [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/MP0Dgnhl-t4GQxEM5.png" group-title="Bóng Đá",00:00 06/12 Frosinone vs Inter [BLV BLACK PANTHER ]
-https://gn-live.saigon999.live/lavie/lavie@hnstream.m3u8
-#EXTINF:-1 tvg-id="0d9d7835695a6f" tvg-name="00:30 06/12 Villarreal vs Real Sociedad [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/65Z85Uh5-GSuwY3p9.png" group-title="Bóng Đá",00:30 06/12 Villarreal vs Real Sociedad [BLV Wanda]
-https://gn-live.saigon999.live/123che/123che@hnstream.m3u8
-#EXTINF:-1 tvg-id="225d566a5be190" tvg-name="03:00 06/12 Barcelona vs Celta Vigo [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/8dhw5vxS-fcDVLdrL.png" group-title="Bóng Đá",03:00 06/12 Barcelona vs Celta Vigo [Blv Thanos]
-https://nembientv.com/live/225d566a5be190/index.m3u8
-#EXTINF:-1 tvg-id="ffb9e0bf080e3d" tvg-name="03:00 06/12 Brentford vs Manchester City [BLV Vision]" tvg-logo="https://static.flashscore.com/res/image/data/bBj3NWfM-r9Mudk7j.png" group-title="Bóng Đá",03:00 06/12 Brentford vs Manchester City [BLV Vision]
-https://nembientv.com/live/ffb9e0bf080e3d/index.m3u8
 #EXTINF:-1 tvg-id="9ef87885e67a26" tvg-name="18:00 06/12 Phu Dong Ninh Binh vs Công An Hà Nội [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/vHkP4zDr-nD3eT8Ou.png" group-title="Bóng Đá",18:00 06/12 Phu Dong Ninh Binh vs Công An Hà Nội [Blv Thanos]
 https://nembientv.com/live/9ef87885e67a26/index.m3u8
 #EXTINF:-1 tvg-id="8bfb123b536f6e" tvg-name="18:30 06/12 Genoa vs Torino [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/WznpqVfM-hCD6m1R3.png" group-title="Bóng Đá",18:30 06/12 Genoa vs Torino [BLV BLACK PANTHER ]
