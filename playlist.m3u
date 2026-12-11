@@ -1,15 +1,35 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="98b71275f1b866" tvg-name="18:00 11/12 Thép Xanh Nam Định vs Song Lam Nghe An [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/6oSz1BdM-4YgEdVnq.png" group-title="Bóng Đá",18:00 11/12 Thép Xanh Nam Định vs Song Lam Nghe An [Blv Thanos]
-https://nembientv.com/live/98b71275f1b866/index.m3u8
-#EXTINF:-1 tvg-id="667575418df4d8" tvg-name="19:15 11/12 Viettel vs Hanoi FC [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/0Qfb99EG-vcLqLXYS.png" group-title="Bóng Đá",19:15 11/12 Viettel vs Hanoi FC [BLV BLACK PANTHER ]
-https://nembientv.com/live/667575418df4d8/index.m3u8
-#EXTINF:-1 tvg-id="ffcfc280da7c83" tvg-name="21:50 11/12 Al Kholood vs Al Hilal [BLV Vision]" tvg-logo="https://static.flashscore.com/res/image/data/vT3vzkzB-4hpwfka3.png" group-title="Bóng Đá",21:50 11/12 Al Kholood vs Al Hilal [BLV Vision]
-https://nembientv.com/live/ffcfc280da7c83/index.m3u8
-#EXTINF:-1 tvg-id="3370beb38c5a91" tvg-name="06:30 11/12 Osasco W vs NEC Red Rockets W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/nZge61Wg-zsA7gH8H.png" group-title="Bóng Chuyền",06:30 11/12 Osasco W vs NEC Red Rockets W [BLV The Hulk]
-https://gn-live.saigon999.live/thehulk/thehulk@hnstream.m3u8
-#EXTINF:-1 tvg-id="53c82a67ab6a55" tvg-name="14:00 11/12 Nữ Quân đội vs Nữ Hà Nội [BLV The Hulk]" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Bóng Chuyền",14:00 11/12 Nữ Quân đội vs Nữ Hà Nội [BLV The Hulk]
-https://nembientv.com/live/53c82a67ab6a55/index.m3u8
-#EXTINF:-1 tvg-id="e8558f98fbb7ed" tvg-name="16:30 11/12 Quân đội vs Công an Nhân dân [BLV Wanda]" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Bóng Chuyền",16:30 11/12 Quân đội vs Công an Nhân dân [BLV Wanda]
-https://nembientv.com/live/e8558f98fbb7ed/index.m3u8
-#EXTINF:-1 tvg-id="24958c8ca015a8" tvg-name="22:00 11/12 Saratov W vs St. Petersburg W [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/YV4u18fM-zBZQiSmG.png" group-title="Bóng Chuyền",22:00 11/12 Saratov W vs St. Petersburg W [BLV Wanda]
-https://nembientv.com/live/24958c8ca015a8/index.m3u8
+#EXTINF:-1 tvg-id="d4a12e21cbdcd0" tvg-name="00:30 12/12 Al Ittihad vs Al Ahli SC [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/UmlxT0ZA-xdB0SprH.png" group-title="Bóng Đá",00:30 12/12 Al Ittihad vs Al Ahli SC [BLV BLACK PANTHER ]
+https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
+#EXTINF:-1 tvg-id="f0d6a9aa1da221" tvg-name="01:00 12/12 U. Cluj vs CFR Cluj [BLV Vision]" tvg-logo="https://static.flashscore.com/res/image/data/IZxpvYFG-v1mKniN8.png" group-title="Bóng Đá",01:00 12/12 U. Cluj vs CFR Cluj [BLV Vision]
+https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
+#EXTINF:-1 tvg-id="598c3ca24e5ae4" tvg-name="02:30 12/12 Hamburger SV vs Schalke [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/vy7iqCwS-86lnAaq9.png" group-title="Bóng Đá",02:30 12/12 Hamburger SV vs Schalke [BLV Wanda]
+https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+#EXTINF:-1 tvg-id="238032cb43e7e2" tvg-name="02:45 12/12 Auxerre vs Toulouse [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/CngTkQyS-StfGPPS1.png" group-title="Bóng Đá",02:45 12/12 Auxerre vs Toulouse [Blv Thanos]
+https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
+#EXTINF:-1 tvg-id="9dacff1a457858" tvg-name="02:45 12/12 Udinese vs Frosinone [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/AZBQMaYA-SYw7EcY6.png" group-title="Bóng Đá",02:45 12/12 Udinese vs Frosinone [BLV BLACK PANTHER ]
+https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
+#EXTINF:-1 tvg-id="e7b9183545220f" tvg-name="03:00 12/12 Elche vs Sevilla [BLV Vision]" tvg-logo="https://static.flashscore.com/res/image/data/UcRA5fil-YmCZKGcR.png" group-title="Bóng Đá",03:00 12/12 Elche vs Sevilla [BLV Vision]
+https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
+#EXTINF:-1 tvg-id="1cc16dbf5af54e" tvg-name="17:30 12/12 Erzurumspor vs Kasimpasa [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/nJYjgug5-S4x8F7fi.png" group-title="Bóng Đá",17:30 12/12 Erzurumspor vs Kasimpasa [Blv Thanos]
+https://nembientv.com/live/1cc16dbf5af54e/index.m3u8
+#EXTINF:-1 tvg-id="9c206d867c6223" tvg-name="18:00 12/12 Truong Tuoi Dong Nai vs Phu Dong Ninh Binh [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/bBy2dJxS-CKnsTHLc.png" group-title="Bóng Đá",18:00 12/12 Truong Tuoi Dong Nai vs Phu Dong Ninh Binh [BLV BLACK PANTHER ]
+https://nembientv.com/live/9c206d867c6223/index.m3u8
+#EXTINF:-1 tvg-id="2a1155314b5a86" tvg-name="20:00 12/12 Levante vs Alaves [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/25Tx45il-QqzX7amJ.png" group-title="Bóng Đá",20:00 12/12 Levante vs Alaves [BLV BLACK PANTHER ]
+https://nembientv.com/live/2a1155314b5a86/index.m3u8
+#EXTINF:-1 tvg-id="39ae7da0b5c9f8" tvg-name="22:00 12/12 Ipswich vs Newcastle [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/zm5vbmDa-0C98slBk.png" group-title="Bóng Đá",22:00 12/12 Ipswich vs Newcastle [BLV The Hulk]
+https://nembientv.com/live/39ae7da0b5c9f8/index.m3u8
+#EXTINF:-1 tvg-id="eec795e58e2815" tvg-name="22:00 12/12 Liverpool vs Leeds [BLV Giàng A Rùa]" tvg-logo="https://static.flashscore.com/res/image/data/Gr0cGteM-KCp4zq5F.png" group-title="Bóng Đá",22:00 12/12 Liverpool vs Leeds [BLV Giàng A Rùa]
+https://nembientv.com/live/eec795e58e2815/index.m3u8
+#EXTINF:-1 tvg-id="f5409d75edde9c" tvg-name="22:15 12/12 Villarreal vs Rayo Vallecano [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/65Z85Uh5-GSuwY3p9.png" group-title="Bóng Đá",22:15 12/12 Villarreal vs Rayo Vallecano [BLV Wanda]
+https://nembientv.com/live/f5409d75edde9c/index.m3u8
+#EXTINF:-1 tvg-id="b6b5eb408d67c6" tvg-name="22:30 12/12 Stuttgart vs Union Berlin [BLV Vision]" tvg-logo="https://static.flashscore.com/res/image/data/x0YB6veM-f1Z3XxZa.png" group-title="Bóng Đá",22:30 12/12 Stuttgart vs Union Berlin [BLV Vision]
+https://nembientv.com/live/b6b5eb408d67c6/index.m3u8
+#EXTINF:-1 tvg-id="86b98e4793328e" tvg-name="23:15 12/12 PSG vs Paris FC [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/EskJufg5-A7UDDuOO.png" group-title="Bóng Đá",23:15 12/12 PSG vs Paris FC [Blv Thanos]
+https://nembientv.com/live/86b98e4793328e/index.m3u8
+#EXTINF:-1 tvg-id="4b855815b18a18" tvg-name="14:30 12/12 Tianjin W vs Shanghai W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/URSSS4hl-0vfE40gk.png" group-title="Bóng Chuyền",14:30 12/12 Tianjin W vs Shanghai W [BLV The Hulk]
+https://nembientv.com/live/4b855815b18a18/index.m3u8
+#EXTINF:-1 tvg-id="cbddb9f9940d3b" tvg-name="18:00 12/12 Sungurlu  vs Fenerbahce [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/tjDcEUAr-Y5J053R1.png" group-title="Bóng Chuyền",18:00 12/12 Sungurlu  vs Fenerbahce [BLV The Hulk]
+https://nembientv.com/live/cbddb9f9940d3b/index.m3u8
+#EXTINF:-1 tvg-id="759c329a5dfd3e" tvg-name="20:00 12/12 Galatasaray  vs Istanbul BB [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/fgEw8ke5-SlztVJL8.png" group-title="Bóng Chuyền",20:00 12/12 Galatasaray  vs Istanbul BB [BLV Wanda]
+https://nembientv.com/live/759c329a5dfd3e/index.m3u8
