@@ -1,17 +1,15 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="fa0cda486c290f" tvg-name="19:00 10/12 Johor DT vs Shan Utd [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/SlUDTKeM-d29rUy0U.png" group-title="Bóng Đá",19:00 10/12 Johor DT vs Shan Utd [Blv Thanos]
-https://nembientv.com/live/fa0cda486c290f/index.m3u8
-#EXTINF:-1 tvg-id="95d161410e4342" tvg-name="19:30 10/12 Abha vs Al Riyadh [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/8bELNbeM-E9j3kB6r.png" group-title="Bóng Đá",19:30 10/12 Abha vs Al Riyadh [BLV Wanda]
-https://nembientv.com/live/95d161410e4342/index.m3u8
-#EXTINF:-1 tvg-id="99de2ea06bb8e2" tvg-name="19:30 10/12 Cong An Ha Noi vs Svay Rieng [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/CU93T5Fa-KnmSRxvE.png" group-title="Bóng Đá",19:30 10/12 Cong An Ha Noi vs Svay Rieng [BLV BLACK PANTHER ]
-https://nembientv.com/live/99de2ea06bb8e2/index.m3u8
-#EXTINF:-1 tvg-id="c87493cb4c2a0c" tvg-name="22:30 10/12 Kairat Almaty vs Univ. Craiova [BLV Vision]" tvg-logo="https://static.flashscore.com/res/image/data/6uyKz6FG-rwQpsSWo.png" group-title="Bóng Đá",22:30 10/12 Kairat Almaty vs Univ. Craiova [BLV Vision]
-https://nembientv.com/live/c87493cb4c2a0c/index.m3u8
-#EXTINF:-1 tvg-id="f10f21c4be915b" tvg-name="14:00 10/12 Nữ Hà Nội vs Nữ Tây Ninh [BLV The Hulk]" tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/6/6a/Logo_H%C3%A0_N%E1%BB%99i_Tasco_Auto.png/250px-Logo_H%C3%A0_N%E1%BB%99i_Tasco_Auto.png?utm_source=vi.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Bóng Chuyền",14:00 10/12 Nữ Hà Nội vs Nữ Tây Ninh [BLV The Hulk]
+#EXTINF:-1 tvg-id="98b71275f1b866" tvg-name="18:00 11/12 Thép Xanh Nam Định vs Song Lam Nghe An [Blv Thanos]" tvg-logo="https://static.flashscore.com/res/image/data/6oSz1BdM-4YgEdVnq.png" group-title="Bóng Đá",18:00 11/12 Thép Xanh Nam Định vs Song Lam Nghe An [Blv Thanos]
+https://nembientv.com/live/98b71275f1b866/index.m3u8
+#EXTINF:-1 tvg-id="667575418df4d8" tvg-name="19:15 11/12 Viettel vs Hanoi FC [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/0Qfb99EG-vcLqLXYS.png" group-title="Bóng Đá",19:15 11/12 Viettel vs Hanoi FC [BLV BLACK PANTHER ]
+https://nembientv.com/live/667575418df4d8/index.m3u8
+#EXTINF:-1 tvg-id="ffcfc280da7c83" tvg-name="21:50 11/12 Al Kholood vs Al Hilal [BLV Vision]" tvg-logo="https://static.flashscore.com/res/image/data/vT3vzkzB-4hpwfka3.png" group-title="Bóng Đá",21:50 11/12 Al Kholood vs Al Hilal [BLV Vision]
+https://nembientv.com/live/ffcfc280da7c83/index.m3u8
+#EXTINF:-1 tvg-id="3370beb38c5a91" tvg-name="06:30 11/12 Osasco W vs NEC Red Rockets W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/nZge61Wg-zsA7gH8H.png" group-title="Bóng Chuyền",06:30 11/12 Osasco W vs NEC Red Rockets W [BLV The Hulk]
 https://gn-live.saigon999.live/thehulk/thehulk@hnstream.m3u8
-#EXTINF:-1 tvg-id="11f804fb372cbd" tvg-name="16:30 10/12 Công an Nhân dân vs Ninh Bình [BLV The Hulk]" tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/7/7b/Logo_CLB_C%C3%B4ng_an_nh%C3%A2n_d%C3%A2n_%282026%29.png/250px-Logo_CLB_C%C3%B4ng_an_nh%C3%A2n_d%C3%A2n_%282026%29.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Bóng Chuyền",16:30 10/12 Công an Nhân dân vs Ninh Bình [BLV The Hulk]
-https://nembientv.com/live/11f804fb372cbd/index.m3u8
-#EXTINF:-1 tvg-id="dfe64bd2a4902b" tvg-name="20:00 10/12 Al Ahly W vs Zhetysu W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/t6mMqfXg-WlsdGN3i.png" group-title="Bóng Chuyền",20:00 10/12 Al Ahly W vs Zhetysu W [BLV The Hulk]
-https://nembientv.com/live/dfe64bd2a4902b/index.m3u8
-#EXTINF:-1 tvg-id="96db5fda59446e" tvg-name="23:30 10/12 Eczacibasi W vs Alianza Lima W [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png" group-title="Bóng Chuyền",23:30 10/12 Eczacibasi W vs Alianza Lima W [BLV Wanda]
-https://nembientv.com/live/96db5fda59446e/index.m3u8
+#EXTINF:-1 tvg-id="53c82a67ab6a55" tvg-name="14:00 11/12 Nữ Quân đội vs Nữ Hà Nội [BLV The Hulk]" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Bóng Chuyền",14:00 11/12 Nữ Quân đội vs Nữ Hà Nội [BLV The Hulk]
+https://nembientv.com/live/53c82a67ab6a55/index.m3u8
+#EXTINF:-1 tvg-id="e8558f98fbb7ed" tvg-name="16:30 11/12 Quân đội vs Công an Nhân dân [BLV Wanda]" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Bóng Chuyền",16:30 11/12 Quân đội vs Công an Nhân dân [BLV Wanda]
+https://nembientv.com/live/e8558f98fbb7ed/index.m3u8
+#EXTINF:-1 tvg-id="24958c8ca015a8" tvg-name="22:00 11/12 Saratov W vs St. Petersburg W [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/YV4u18fM-zBZQiSmG.png" group-title="Bóng Chuyền",22:00 11/12 Saratov W vs St. Petersburg W [BLV Wanda]
+https://nembientv.com/live/24958c8ca015a8/index.m3u8
