@@ -1,10 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="114f73cbeb9c09" tvg-name="03:00 20/12 Barcelona vs Real Sociedad [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/8dhw5vxS-fcDVLdrL.png" group-title="Bóng Đá",03:00 20/12 Barcelona vs Real Sociedad [BLV BLACK PANTHER ]
-https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
-#EXTINF:-1 tvg-id="243d0d6057bc6a" tvg-name="03:00 20/12 Milizac vs PSG [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/SvoSKnDr-AsV47sc4.png" group-title="Bóng Đá",03:00 20/12 Milizac vs PSG [BLV Wanda]
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2649304" tvg-name="06:00 20/12 Belgrano vs River Plate [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=JHmrPpbS_j_YRgJHIIZQh7KZnk0QYIc3LV995iZ7bqJ5mok6qvXa-aP4Mcs3LbvKPFRLiFWapAWMBKZ1maXwuwXpF0e9_ySWKYrw4QmElw0xyOPuzRS5eB-c0z714SiiZ75e" group-title="Bóng Đá",06:00 20/12 Belgrano vs River Plate [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2649304/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2540150" tvg-name="15:00 20/12 Adelaide United vs Newcastle Jets [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=X6baN40UyZRjRQCFNZm9004emFETcqLU9WgfgjYaqNcWQWLmJRt7IcYinCkbUrPH2CmPMpkbkxpM1VIvEHBZ9mVQl01O_CaHzK83aFpiOSfREPo0QHzAoh4USbjeGOc3FqLz" group-title="Bóng Đá",15:00 20/12 Adelaide United vs Newcastle Jets [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2540150/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2489216" tvg-name="18:15 20/12 NEC Nijmegen vs ADO Den Haag [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=oboJCK9ccyUNVkFNc8woSD-AyhjUkYtrxmPQfO9MJCKdjugre_QrGYbKn4rTjBB8-gPCiC1aLlWcOaQ9Et7ISYh9ZyJbmWymhazybXkHNWp1YUotMczaZvi0HC04_MyIhsM5" group-title="Bóng Đá",18:15 20/12 NEC Nijmegen vs ADO Den Haag [BLV Nhà Đài]
@@ -57,22 +51,8 @@ https://nembientv.com/live/livenb_2602045/index.m3u8
 https://nembientv.com/live/livenb_2653201/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602046" tvg-name="07:00 20/12 Atlanta Hawks vs Orlando Magic [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=47G6NSIpGRnYB_JXFUl8SciOqsLbHSZuiKUKu8dwo9frfSpMRItUCsRHM6kJote8sglFCSY3bWsvBz21v_D2ulwRG0vd9Kbh4OjLkO2Wfs4NxcFuvfT_sYt28dpb5rbmBPi4" group-title="Bóng Rổ",07:00 20/12 Atlanta Hawks vs Orlando Magic [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2602046/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2621788" tvg-name="07:00 20/12 Utah vs Sam Houston State [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=_QEbqdonWjPZTKp9tyUhU2FW3yehuRsJDcZ56lqDoOO2DeWuvO5AJlJmcQAiqxWxsUFwiJb_strDRb-MBl8fdIgfy5GFTw6B_pMUbTnkkUvoZ-v2Pm_gvAm8fHnCggyPUnOk" group-title="Bóng Rổ",07:00 20/12 Utah vs Sam Houston State [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2621788/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2628872" tvg-name="07:00 20/12 Mississippi vs North Carolina State [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=WD5u_90jobh9dMesHgdjmIpYjRTw5bmNr5kci69XyA3Nfw_n9NLBs7my4FzD4LWiGa8Itv7AXiiAWsfre2Yzi4u0JM1NvLA9HVG3Ai08NxfkE5kiG6NNKE0aSSFD645u_Kp4" group-title="Bóng Rổ",07:00 20/12 Mississippi vs North Carolina State [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2628872/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2621806" tvg-name="07:30 20/12 Washington State vs Seattle [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=mHUwd5epZ5fgy6IuS4HSlCFzd4QD3vXvi90_WqDHzYf85Cd4uwzikKMndbWAQrKwWDBpRzuByRES1FUNVk6w8BOlmWtAZs0QnefsmFeXL9qBfX37RS29pSWhuL-CrT3zcPZA" group-title="Bóng Rổ",07:30 20/12 Washington State vs Seattle [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2621806/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602047" tvg-name="08:00 20/12 Dallas Mavericks vs Chicago Bulls [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=xUmYgZJPS5rbCLPNkt7gGsi5-cRPkfGNUXL0kvL7MYeBjSpsbCPvnEBm5WJHbJolqBtLhQ7AAn-qd4AIR_Nb0XM6qK8nzwmk_8l0hCMXPbZ2M58LLSJBTO1Py0tcZ9KC5xha" group-title="Bóng Rổ",08:00 20/12 Dallas Mavericks vs Chicago Bulls [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2602047/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2621807" tvg-name="08:00 20/12 Creighton vs Villanova [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=f3TjzOuenedcjaki7EvmaOx9_80Na4IqXbI45LjAOVVakfsZjdnsMJxCH_itwGKtZsCeXU7KYTnYMN_7ie4hDchaZcrti4pVRFBH1xlL0T74v3TDjXvim-pv0f7swYvt7oMv" group-title="Bóng Rổ",08:00 20/12 Creighton vs Villanova [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2621807/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2621809" tvg-name="08:00 20/12 Portland vs Wyoming [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=TcB6nr8EIJ1Y2uqXrWBIZdb3orE7qO4qV87N6XM9WrPmfhOSxoIbhUHuaagCKfrnZbcqiQCqEB8qeWNYUWZFEBzWcvPCnVhImRus32pSL5aP-MiHec9rZpjFVwNLovjgQWrS" group-title="Bóng Rổ",08:00 20/12 Portland vs Wyoming [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2621809/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2621810" tvg-name="08:30 20/12 St Johns vs DePaul [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=6y3mvTyzBHdltHq0M4p42JRvytN3sUiNX8xlNf05aIaVFXo0ekOYfMbUpEHRcv5uuHD7QQuIgHpdtgwm_C4tmetQYuCxdDaqZ4rROc9JjExlvBdP3qIpHYQ4lICUC5RWjLV8" group-title="Bóng Rổ",08:30 20/12 St Johns vs DePaul [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2621810/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2621811" tvg-name="08:30 20/12 Tulsa vs Utah State [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=8REdUgHpOd2r_VOleImlFygJnwsCuX-T0oHkGeYB2w9wmw6hlOBFwUEJ7cpg8QrsqeFMdeBU3PqFYnp2BRrmtjLFaIsZi4C4CiVF-GO2Xy2uPm2vzwZnfQaZ9cAHoTFQkhjq" group-title="Bóng Rổ",08:30 20/12 Tulsa vs Utah State [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2621811/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602048" tvg-name="09:00 20/12 Denver Nuggets vs Los Angeles Lakers [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=ML2ZPQiAesvsmGlMa-a-1bQK-gEvPbnWNrWftW5Qo2jt6kBRfDCpMuJ0qE-hX1WnjMIhMAZLkWQUAbWfV_cEFcsBreuvG1nPxwAhcMXoJUkq_W9qFtSNm3MBj-JLtrfdoKRm" group-title="Bóng Rổ",09:00 20/12 Denver Nuggets vs Los Angeles Lakers [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2602048/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2621793" tvg-name="09:00 20/12 Clemson vs Cincinnati [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=poICSNAM2j-e-SD60d6GXHtXbKV3mFk9bW5ixhK4FtpoCow4TYRJB1VCbNWyE7akY9ZEutSfZeN_AdMTX5m9VYD35oozHm3j9SvmDriKvSHkMRrYYqG1b5TFiq1ArghzPZ3b" group-title="Bóng Rổ",09:00 20/12 Clemson vs Cincinnati [BLV Nhà Đài]
