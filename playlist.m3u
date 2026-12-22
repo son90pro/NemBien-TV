@@ -1,12 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="50aab059520a1b" tvg-name="00:30 23/12 Fenerbahce vs 24 Erzincanspor [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/2NnRTQjl-llnQ8REs.png" group-title="Bóng Đá",00:30 23/12 Fenerbahce vs 24 Erzincanspor [BLV IRON MAN]
-https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2514060" tvg-name="01:45 23/12 Braga vs Académico de Viseu [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=yv9V9_QmKgxeR1OW7Ap-gm7lnmb5ZN2MnMocwJCDQFU6f03nK-U2DJsc1Rf-8OADdmWVV0pMmP8aiCdOxBmY0sSsMbY5K-St6LrTEgKTMbkMHUm6XABsl2ivyzplFS8vpg9L" group-title="Bóng Đá",01:45 23/12 Braga vs Académico de Viseu [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2514060/index.m3u8
-#EXTINF:-1 tvg-id="3f44e5fad1ab37" tvg-name="03:00 23/12 Inter vs Lazio [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/lxz64qDa-O8c8nWOb.png" group-title="Bóng Đá",03:00 23/12 Inter vs Lazio [BLV BLACK PANTHER ]
-https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2612849" tvg-name="03:00 23/12 Inter Milan vs Lazio [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=zxX5SUbm0SjuCnDuZSzYPLJ4tbVRPToSvicC7Nf90R6T2kCxDmA7z4OLRVhhV4rsZp6nREGjyy-kZTC3weho7ZPiIDGi4-7YByL6RAo4QRLu0w012EdNgoUSPX05XTzYc7te" group-title="Bóng Đá",03:00 23/12 Inter Milan vs Lazio [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2612849/index.m3u8
 #EXTINF:-1 tvg-id="16c510e4976a05" tvg-name="13:00 23/12 Công an phú thọ vs Quân khu 3 [BLV The Hulk]" tvg-logo="https://volleybox.net/media/upload/teams/big_17592426784P19V.png" group-title="Bóng Đá",13:00 23/12 Công an phú thọ vs Quân khu 3 [BLV The Hulk]
 https://nembientv.com/live/16c510e4976a05/index.m3u8
 #EXTINF:-1 tvg-id="1e6ca0216b95d6" tvg-name="16:30 23/12 Sanfrecce Hiroshima vs Gamba Osaka [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/CWtDiFhl-pSNkZ1lS.png" group-title="Bóng Đá",16:30 23/12 Sanfrecce Hiroshima vs Gamba Osaka [BLV IRON MAN]
@@ -23,8 +15,6 @@ https://nembientv.com/live/e96dd93ce9b2e6/index.m3u8
 https://nembientv.com/live/livenb_2540003/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2618825" tvg-name="21:00 24/12 FC Renaissance du Congo vs Les Aigles du Congo [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=XKPeHT7r8nuKwD3XnPBmjcQpa9UWYk1toRVih8iQEj7oeoePpLlejno1DKC6NwzPHgT-h4Fs9XRGOuh9mq3LTNTUp5_8w7n4ieXWN-SwVi174I-mtaVdR6lM7jaomG_7b681" group-title="Bóng Đá",21:00 24/12 FC Renaissance du Congo vs Les Aigles du Congo [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2618825/index.m3u8
-#EXTINF:-1 tvg-id="96f283ada07a32" tvg-name="02:30 23/12 ChKS Chelm vs Slepsk Suwalki [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/2k9eFNHG-6HChPv4h.png" group-title="Bóng Chuyền",02:30 23/12 ChKS Chelm vs Slepsk Suwalki [BLV Wanda]
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
 #EXTINF:-1 tvg-id="fdf9c549e5615e" tvg-name="17:00 23/12 Woori vs Kepco [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/SSYZv4hl-ziBQ5FjN.png" group-title="Bóng Chuyền",17:00 23/12 Woori vs Kepco [BLV Wanda]
 https://nembientv.com/live/fdf9c549e5615e/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602070" tvg-name="08:00 23/12 Oklahoma City Thunder vs Detroit Pistons [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=StNbQ4nDtZfZ0JVsz1j8bl9wAsncWLYe-3SULy5pkLZ3-4PYftfWVzRJbyUOLysK2qSwOQef__CC6FvWDSFYU9S91KAtfx9TtGfAoH-kb-w5Bi--3XQFHHM41aO2JyGyWEPi" group-title="Bóng Rổ",08:00 23/12 Oklahoma City Thunder vs Detroit Pistons [BLV Nhà Đài]
