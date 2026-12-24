@@ -1,17 +1,51 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="1b8f98924d136e" tvg-name="21:00 24/12 Goztepe vs Corum [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/fiv9SEWg-OGqQfjL1.png" group-title="Bóng Đá",21:00 24/12 Goztepe vs Corum [BLV Wanda]
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2618825" tvg-name="21:00 24/12 FC Renaissance du Congo vs Les Aigles du Congo [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=XKPeHT7r8nuKwD3XnPBmjcQpa9UWYk1toRVih8iQEj7oeoePpLlejno1DKC6NwzPHgT-h4Fs9XRGOuh9mq3LTNTUp5_8w7n4ieXWN-SwVi174I-mtaVdR6lM7jaomG_7b681" group-title="Bóng Đá",21:00 24/12 FC Renaissance du Congo vs Les Aigles du Congo [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2618825/index.m3u8
-#EXTINF:-1 tvg-id="42e76fb35b998f" tvg-name="22:35 24/12 Al Sharjah vs Al Ain [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/Yq6dwwdM-Ma5gfLsn.png" group-title="Bóng Đá",22:35 24/12 Al Sharjah vs Al Ain [BLV BLACK PANTHER ]
+#EXTINF:-1 tvg-id="442f8d280307d4" tvg-name="00:30 25/12 Besiktas vs Eskisehirspor [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/W0HRCIjl-OnrtpsZ9.png" group-title="Bóng Đá",00:30 25/12 Besiktas vs Eskisehirspor [BLV BLACK PANTHER ]
 https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2611447" tvg-name="22:35 24/12 Sharjah vs Al Ain [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=tS8t7qozrI_h2rtmHKXh88GinU-pamVMHqDrE9sZHeyI7O1KwTzfNNDoqTd9Hl-ZmR8-WKVQrxJeVLKlrvEjM-XSti75A9S0chZdnDvArE3ksY133YREYi_vQv20qm0Wqrz1" group-title="Bóng Đá",22:35 24/12 Sharjah vs Al Ain [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2611447/index.m3u8
-#EXTINF:-1 tvg-id="2223b190db609d" tvg-name="23:00 24/12 Trabzonspor vs Sebat Spor Kulubu [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/zgMpSqZg-IazMqVnP.png" group-title="Bóng Đá",23:00 24/12 Trabzonspor vs Sebat Spor Kulubu [BLV IRON MAN]
+#EXTINF:-1 tvg-id="aee84cfc9f3585" tvg-name="01:00 25/12 Ceramica Cleopatra vs Al Ahly [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/U10spnGG-jFZNeE0K.png" group-title="Bóng Đá",01:00 25/12 Ceramica Cleopatra vs Al Ahly [BLV IRON MAN]
 https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2646807" tvg-name="23:45 24/12 Kuwait SC vs Al-Fahaheel [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=2RB2xYPBMgJ6tUvQHLTGdRaps34Tg6bz1brQrwO1RtUBFoCamrLHCriuJXsgP0oMh6TSqj0SpXJIEAtVHFf-N-gwCapQGHYtcb9QAENFE9_ZqWvL0sAcdt2lPSQACmjzF-U7" group-title="Bóng Đá",23:45 24/12 Kuwait SC vs Al-Fahaheel [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2646807/index.m3u8
-#EXTINF:-1 tvg-id="c9aabb37e66646" tvg-name="19:00 24/12 Vĩnh Long vs Thành phố Đồng Nai [BLV Wanda]" tvg-logo="https://volleybox.net/media/upload/teams/big_17419472751ODdn.png" group-title="Bóng Chuyền",19:00 24/12 Vĩnh Long vs Thành phố Đồng Nai [BLV Wanda]
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+#EXTINF:-1 tvg-id="ecfb62861016b5" tvg-name="19:15 25/12 Công An Hà Nội vs Bac Ninh [BLV Giàng A Rùa]" tvg-logo="https://static.flashscore.com/res/image/data/CU93T5Fa-KnmSRxvE.png" group-title="Bóng Đá",19:15 25/12 Công An Hà Nội vs Bac Ninh [BLV Giàng A Rùa]
+https://nembientv.com/live/ecfb62861016b5/index.m3u8
+#EXTINF:-1 tvg-id="2a9899e9b6c36c" tvg-name="19:45 25/12 Al Shabab vs Majees SC [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/Ug76MTAr-QLaYdruA.png" group-title="Bóng Đá",19:45 25/12 Al Shabab vs Majees SC [BLV IRON MAN]
+https://nembientv.com/live/2a9899e9b6c36c/index.m3u8
+#EXTINF:-1 tvg-id="20b994e14d2111" tvg-name="21:00 25/12 Al Ramtha vs Al Wehdat [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/AcAGnYwS-riw7cLfq.png" group-title="Bóng Đá",21:00 25/12 Al Ramtha vs Al Wehdat [BLV The Hulk]
+https://nembientv.com/live/20b994e14d2111/index.m3u8
+#EXTINF:-1 tvg-id="d66a7624f95aea" tvg-name="22:00 25/12 Al Minaa vs Al Golan [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/ruB0shDa-KptdoeRG.png" group-title="Bóng Đá",22:00 25/12 Al Minaa vs Al Golan [BLV BLACK PANTHER ]
+https://nembientv.com/live/d66a7624f95aea/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2611445" tvg-name="22:35 25/12 Shabab Al-Ahli Dubai vs Al Wahda [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=Jp9LKM2j2HPHuZg1xyopZjo1dKql687NkikVB7SFmagWPPujd3xRcsMjFRVt4TcscrYR0AIwJhCoFw9_64_3Rnt-6O3MBR8JGnJg_-AZPdBH2sQbeM4zt6t-dIcFfhFFZYIM" group-title="Bóng Đá",22:35 25/12 Shabab Al-Ahli Dubai vs Al Wahda [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2611445/index.m3u8
+#EXTINF:-1 tvg-id="590603cb161cce" tvg-name="22:45 25/12 Al Nasr vs Fanja SC [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/8rsL4UzS-4EmGROKq.png" group-title="Bóng Đá",22:45 25/12 Al Nasr vs Fanja SC [BLV Wanda]
+https://nembientv.com/live/590603cb161cce/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2540152" tvg-name="15:40 26/12 Western Sydney Wanderers vs Newcastle Jets [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=OFsOre3LdifrGubzRWveI1rnQcgHY0GxJ6tulYqCaPVWQatqiYRTxFPAwg26p3NuKGrCO4iv4DFER5OhNg8Wn4gTk6vKkcNbfVI5k8zSV4WoNmH1wdwuxl0ERjl3IJCTxxDD" group-title="Bóng Đá",15:40 26/12 Western Sydney Wanderers vs Newcastle Jets [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2540152/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2494168" tvg-name="19:30 26/12 Aston Villa vs Leeds United [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=msM4JbQdqMmoPdN3JVXTeclLnguEFzQuL91MAKAT2wCsdFgw086c9_lcWGt0hkjMVSRg4pW74YnJD_qR0rdHQh0lMRNkNQOTwgVJjEObfbX2pSRiy59HhtvA3oRu1NPJYdzF" group-title="Bóng Đá",19:30 26/12 Aston Villa vs Leeds United [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2494168/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2501517" tvg-name="19:30 26/12 Sheffield United vs Middlesbrough [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=n5zlaxW2rTpR6KgKzUzmOccbeZp89mjzM56hzNtSaW3Y9ebECvbUt2kxRiO6xY35zaTDqK7eJc4bEMFV5p0TSX6X8swPlaF_oQq_f6xhTM_3cwa0gduGmakd6sZnz7aN1Npq" group-title="Bóng Đá",19:30 26/12 Sheffield United vs Middlesbrough [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2501517/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2501519" tvg-name="19:30 26/12 Bolton Wanderers vs Burnley [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=yGE69Lf4oyvtB68gmdWLF-toZ3UVLXMchv-wLpiASfrja06nksTltnZB2fgmncvQa_FS8E7nhCNODQ2SAFIQMFucY1OwNNrS90bWeQMFShtpwm9Dg1TyeYUqGr046b4gWls8" group-title="Bóng Đá",19:30 26/12 Bolton Wanderers vs Burnley [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2501519/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2617231" tvg-name="21:00 26/12 Llanelli Town vs Pure Swansea [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=io3OY5PprAcqJJJ8Z2_nkpPNm4bYGafKnJmu5N2naF1C4zmQMohh8ywzTO8MEaTia3MraEjCkPcbYCZln8FkAlTcL3cxQXe0tCzKsixW4f4fFaHKxE_LCVORxG8bq5rlatrn" group-title="Bóng Đá",21:00 26/12 Llanelli Town vs Pure Swansea [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2617231/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2494162" tvg-name="22:00 26/12 Fulham vs Brighton and Hove Albion [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=Z67CRgnr45-7Hqe9MkwkOJkZicccMKxi50TqWwrJqfuryASovpZhy2JyxuitqyTJNYQsr5DTBsj1GidPgpOZe9F2hHdfPdwei2CsZR20jHqr8VKfy_JsruMOkN9rewrprXNv" group-title="Bóng Đá",22:00 26/12 Fulham vs Brighton and Hove Albion [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2494162/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2494163" tvg-name="22:00 26/12 Everton vs Sunderland [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=fQx0xKzrTfeZxoNxrAYacB-nvItKOYdWmdu3hd5cedpF112mKeMa6gsHdqblarcQBGaIyXSmP46lvO3PhWMy14UDn0OMQqMhYKE_vkCJgBzISKK49I3M77oPEmLT0g_rgfwx" group-title="Bóng Đá",22:00 26/12 Everton vs Sunderland [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2494163/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2494164" tvg-name="22:00 26/12 Tottenham Hotspur vs Bournemouth [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=iXiwIuSjNRNI7c_aiVUADIm3dbT4hZOMiqVnoFDK8Th9nGYPYxIMWFFL7GyijsJb81JEJpqB45YW8MR59HPwNQ8hG5DAtP7LsrpSyfPp9I58ISJATLbE8C2U4dzE-51vkX3J" group-title="Bóng Đá",22:00 26/12 Tottenham Hotspur vs Bournemouth [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2494164/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2494166" tvg-name="22:00 26/12 Ipswich Town vs Brentford [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=cIW22QiOJd6RbiecGu3snrNZ6jEzJGorDpWZsyhxc2G3TvnakW37YsWsmTwAMhgx45p4XBh9NQjHVjIwaxKZU9y-78B1J4mCnbYAFF7l3oO624CUOJpTakhq0-5D9KUMmWAv" group-title="Bóng Đá",22:00 26/12 Ipswich Town vs Brentford [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2494166/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2501513" tvg-name="22:00 26/12 Wolverhampton Wanderers vs Swansea City [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=dI-ysRT82IRIZUY7P8KpZW8caNYCqFdXYfEBajZk6NpeCAGp9X9oTxZseRydyMw2UQNymln--qKusA30UJc_pS9LoOKkYyQ3p3nBOSQUHCjT0OP5DsbDnZUWe3Cbv49Q_4YX" group-title="Bóng Đá",22:00 26/12 Wolverhampton Wanderers vs Swansea City [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2501513/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2501514" tvg-name="22:00 26/12 Cardiff City vs Millwall [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=FtCMMtZfkK8FvTFJrlaSVX4KaomgZ86IbLP9Q0lQnR3eL5dngyI2ZoN1g22fnF26PT9MO8GtanoeG2RmpmNeghRxGKNVdywqzXwFwFIXyC_N7hlctb3SArQzpWKo_YO4V8J2" group-title="Bóng Đá",22:00 26/12 Cardiff City vs Millwall [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2501514/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2501515" tvg-name="22:00 26/12 West Ham United vs Norwich City [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=V8ElUKgj0DYNyjX5FclQFF4gSg7Dxi9_eSQOPxCWTrNkKgIfFMdoRMiP3E2ksa3sRDZO_5pbArYvJkiqNpgYW4PS-QJTFoxYKFWb-SwqACiQHJfP6DFXcRxvYfmLpHXW_OJH" group-title="Bóng Đá",22:00 26/12 West Ham United vs Norwich City [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2501515/index.m3u8
+#EXTINF:-1 tvg-id="6616d81a467af6" tvg-name="12:00 25/12 Busan OK vs KAL Jumbos [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/WtePKQDa-dl0la7nl.png" group-title="Bóng Chuyền",12:00 25/12 Busan OK vs KAL Jumbos [BLV The Hulk]
+https://play.saigon8386.live/live_8e01a20967a65b5d/index.m3u8
+#EXTINF:-1 tvg-id="c15dcdcb5ff776" tvg-name="14:00 25/12 Daejeon JKJ W vs GS Caltex W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/C6oehGYg-YPeUstG1.png" group-title="Bóng Chuyền",14:00 25/12 Daejeon JKJ W vs GS Caltex W [BLV The Hulk]
+https://nembientv.com/live/c15dcdcb5ff776/index.m3u8
+#EXTINF:-1 tvg-id="7aca728feb6ed3" tvg-name="20:30 25/12 Crvena zvezda W vs Jedinstvo W [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/rZkLFleM-WAjH6Sn1.png" group-title="Bóng Chuyền",20:30 25/12 Crvena zvezda W vs Jedinstvo W [BLV Wanda]
+https://nembientv.com/live/7aca728feb6ed3/index.m3u8
+#EXTINF:-1 tvg-id="livenb_2487983" tvg-name="15:30 25/12 Sydney Kings vs Illawarra Hawks [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=woR2uAhGpgo5I0nj56Or1vEjWSYYuggaKlrg0yn9-Cx61bSI-gOO3iDtWq2OvTbsjDvZIOSh9vVvc-xJ2pFHcM4Cwtxjr1ymrLCZ6d6pDv1S8pIFXo4d0PH8Q49RUQwz8TE8" group-title="Bóng Rổ",15:30 25/12 Sydney Kings vs Illawarra Hawks [BLV Nhà Đài]
+https://nembientv.com/live/livenb_2487983/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2571297" tvg-name="23:00 25/12 Bahçeşehir Koleji SK vs Trabzonspor BK [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=jZSblB7H8mg9WBV8Me4xUOQ2ACr-5p1CcRKM6lH-7uazdqfG36vctMczwtMZaBz4jPwgZ8TdZlBys6KmCP5Mky9FSRoOxJkP4YNBLn89z-8iVNSE2FA6RfGr92xrDorKxrlS" group-title="Bóng Rổ",23:00 25/12 Bahçeşehir Koleji SK vs Trabzonspor BK [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2571297/index.m3u8
