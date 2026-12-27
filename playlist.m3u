@@ -1,12 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="9e7a35ace1ec98" tvg-name="00:30 28/12 Gent vs Antwerp [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/jNsRqpAr-ETUaLGDL.png" group-title="Bóng Đá",00:30 28/12 Gent vs Antwerp [BLV IRON MAN]
-https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
-#EXTINF:-1 tvg-id="b805f1288a57c0" tvg-name="01:15 28/12 KV Mechelen vs Waregem [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/l2l1jVEG-zVJMgvaS.png" group-title="Bóng Đá",01:15 28/12 KV Mechelen vs Waregem [BLV BLACK PANTHER ]
-https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2547856" tvg-name="01:30 28/12 Sampdoria vs Hellas Verona [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=V12ciKkw89NRV3JytvQbj3ws8vQNthaAvyT-khG6IC9tHEGRRVncI8D6yJ-YcxZdaCSq96euWYLIz_EijGBTugzS89k70W6h2xFg-g3K1mmqHWh1HqSRNSC6TFDRfaYtRc2l" group-title="Bóng Đá",01:30 28/12 Sampdoria vs Hellas Verona [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2547856/index.m3u8
-#EXTINF:-1 tvg-id="20d750810cdc7e" tvg-name="02:00 28/12 Crystal Palace vs Arsenal [BLV Giàng A Rùa]" tvg-logo="https://static.flashscore.com/res/image/data/AFNlsDzS-drybTCiH.png" group-title="Bóng Đá",02:00 28/12 Crystal Palace vs Arsenal [BLV Giàng A Rùa]
-https://play.saigon8386.live/live_6a72772f3740fd16/index.m3u8
 #EXTINF:-1 tvg-id="24e01be2d24130" tvg-name="15:00 28/12 Sydney FC vs Macarthur FC [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/21PYlyyS-Qk9roWnB.png" group-title="Bóng Đá",15:00 28/12 Sydney FC vs Macarthur FC [BLV The Hulk]
 https://nembientv.com/live/24e01be2d24130/index.m3u8
 #EXTINF:-1 tvg-id="3501a48f2ada1f" tvg-name="15:30 28/12 Arema FC vs Persita [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/CnpWgcCa-MZqMwcjh.png" group-title="Bóng Đá",15:30 28/12 Arema FC vs Persita [BLV BLACK PANTHER ]
@@ -41,8 +33,6 @@ https://nembientv.com/live/ff21c6718e4721/index.m3u8
 https://nembientv.com/live/ee036f8587433f/index.m3u8
 #EXTINF:-1 tvg-id="3066c7f9c3c961" tvg-name="23:00 29/12 Slovan Bratislava vs Svidnik [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/OvWOR3Ca-tUs5OyWh.png" group-title="Bóng Chuyền",23:00 29/12 Slovan Bratislava vs Svidnik [BLV Wanda]
 https://nembientv.com/live/3066c7f9c3c961/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2571850" tvg-name="03:00 28/12 FC Barcelona Basquet vs Real Madrid Baloncesto [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=zLKmWhVKnmT_WXZ1YNJvf4KGGpEEMyn_vhSMvL-OwyXVqmSEzIPcYjVm2rWIuyKqKt3OSU2MxerWwvgjTt9dKKIGaRxAViBu6mUB3RI4i2kIayw5X_DiFGzUxj8_Q8vFDG4j" group-title="Bóng Rổ",03:00 28/12 FC Barcelona Basquet vs Real Madrid Baloncesto [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2571850/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602106" tvg-name="07:00 28/12 Detroit Pistons vs Portland Trail Blazers [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=GIXMNFDeIzn_30IobjvD3GRf4CxD43arWhKPqsi2RLWGs9EDsMOEZlX-Yagkazr21s0drXN5q9wba9_gyHMP3npB9kifJE_r_stOX0qbr5MDV3NXnbC18ZegIOWbquA7EeeA" group-title="Bóng Rổ",07:00 28/12 Detroit Pistons vs Portland Trail Blazers [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2602106/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602107" tvg-name="07:00 28/12 San Antonio Spurs vs Atlanta Hawks [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=YMsoPNwIHpGzeT8Hkm4NQGXSxYVwyYlygDWHi2DRftffMvvygUm4FpHaQfWajnkqVQrqyMBcimghnJaGTdLIWl7asBXPumzzUexlfk1rmXBMSxLD3G4OwQaRye_JucmpmX7D" group-title="Bóng Rổ",07:00 28/12 San Antonio Spurs vs Atlanta Hawks [BLV Nhà Đài]
