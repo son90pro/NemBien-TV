@@ -1,10 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="livenb_2496830" tvg-name="02:45 27/12 Standard Liège vs Union Saint-Gilloise [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=r86yFw5XLwZ1bWsnp-Bwp9NPcLdYg8oovw4rghpuyY5344KdvJ3BtNPeOg4CBmvcOHLYnJVj-VQG-OTt_CPbFlpDj7rIMgbscZ47S_Z8vER98fbZluMx4n2a6blnJbbB9Fd2" group-title="Bóng Đá",02:45 27/12 Standard Liège vs Union Saint-Gilloise [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2496830/index.m3u8
-#EXTINF:-1 tvg-id="001c1309b574ed" tvg-name="03:00 27/12 Newcastle vs Manchester City [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/rgS2eBYg-2yb2tbAr.png" group-title="Bóng Đá",03:00 27/12 Newcastle vs Manchester City [BLV BLACK PANTHER ]
-https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2494161" tvg-name="03:00 27/12 Newcastle United vs Manchester City [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=L_9dfsGGBINqU_LkdTmau6zTzhKxVgDHjYdFO5ZbTVOjs_Qne4OsNqOKOOrZn2--zu2AwLZ2dErXZhxGh_5oOU28ibXR_Ohn2oJ-OGu1DZ7SSvyBTgYLiFb9EjKTpEsejJyt" group-title="Bóng Đá",03:00 27/12 Newcastle United vs Manchester City [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2494161/index.m3u8
 #EXTINF:-1 tvg-id="7e90c8b7a30d60" tvg-name="13:05 27/12 Kashima Antlers vs Yokohama FC [BLV IRON MAN]" tvg-logo="https://static.flashscore.com/res/image/data/KzRTl7Ea-4SARfF5k.png" group-title="Bóng Đá",13:05 27/12 Kashima Antlers vs Yokohama FC [BLV IRON MAN]
 https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2540153" tvg-name="14:00 27/12 Melbourne City vs Auckland FC [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=6yNDOE_ljB6MerRNI812zHZF-UMIsiEXQ09auRSORN1EgtIcJ8a-EATjR55vHhQRCTnqG1R_GV7iJLys0QkaTd5V3AtsKTPMmgDp-Ll15TJquiRBpbU4WMA5hKPsxNBk5cJQ" group-title="Bóng Đá",14:00 27/12 Melbourne City vs Auckland FC [BLV Nhà Đài]
@@ -57,8 +51,6 @@ https://nembientv.com/live/8e5448056f2988/index.m3u8
 https://nembientv.com/live/551d86ff333c24/index.m3u8
 #EXTINF:-1 tvg-id="b855b8e7754aca" tvg-name="22:00 28/12 Minchanka W vs Dynamo Moscow W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/ttMqAgdM-EV51Gxtj.png" group-title="Bóng Chuyền",22:00 28/12 Minchanka W vs Dynamo Moscow W [BLV The Hulk]
 https://nembientv.com/live/b855b8e7754aca/index.m3u8
-#EXTINF:-1 tvg-id="livenb_2602093" tvg-name="03:30 27/12 Atlanta Hawks vs Charlotte Hornets [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=47G6NSIpGRnYB_JXFUl8SciOqsLbHSZuiKUKu8dwo9frfSpMRItUCsRHM6kJote8sglFCSY3bWsvBz21v_D2ulwRG0vd9Kbh4OjLkO2Wfs4NxcFuvfT_sYt28dpb5rbmBPi4" group-title="Bóng Rổ",03:30 27/12 Atlanta Hawks vs Charlotte Hornets [BLV Nhà Đài]
-https://nembientv.com/live/livenb_2602093/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602094" tvg-name="05:00 27/12 Utah Jazz vs Indiana Pacers [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=CJJjpOBQzytmuFfoWWqqU7MECLPGYZa1f9HbZyl4T-ogq3ASpE0SXRt6a6T2P7GBghyQ6Yr2glYRFTS63LEnWcaMugAlKipno9G6Qr-261r89iQe40qewzCACX-hNs364irO" group-title="Bóng Rổ",05:00 27/12 Utah Jazz vs Indiana Pacers [BLV Nhà Đài]
 https://nembientv.com/live/livenb_2602094/index.m3u8
 #EXTINF:-1 tvg-id="livenb_2602095" tvg-name="06:00 27/12 Brooklyn Nets vs New Orleans Pelicans [BLV Nhà Đài]" tvg-logo="https://matchora.pro/img?k=vuFB_qyFZFuhTm3GWIkqdFd2WFVPQ-vFdaEa92u2dQJnvx1cjl2SP9GiklL6ZkGhlMSrWvu2VsYBgE0XE976ZrtwulS-3ABEFP2T_HYvyoROUQ_sXV6pGoe8cgWr1bG0BxeF" group-title="Bóng Rổ",06:00 27/12 Brooklyn Nets vs New Orleans Pelicans [BLV Nhà Đài]
