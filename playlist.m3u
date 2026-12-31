@@ -1,6 +1,4 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="640823cf6d1bcf" tvg-name="03:15 31/12 Aston Villa vs Liverpool [BLV BLACK PANTHER ]" tvg-logo="https://static.flashscore.com/res/image/data/QsnteKXg-jwz95gs0.png" group-title="Bóng Đá",03:15 31/12 Aston Villa vs Liverpool [BLV BLACK PANTHER ]
-https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
 #EXTINF:-1 tvg-id="7e545acc326fb4" tvg-name="15:00 31/12 Central Coast Mariners vs Melbourne City [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/fiS2QlWg-WloyQSJM.png" group-title="Bóng Đá",15:00 31/12 Central Coast Mariners vs Melbourne City [BLV Wanda]
 https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
 #EXTINF:-1 tvg-id="1796ade603962a" tvg-name="18:00 31/12 Felgueiras vs Estrela [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/xGblpBh5-vk3KAD9k.png" group-title="Bóng Đá",18:00 31/12 Felgueiras vs Estrela [BLV Wanda]
@@ -25,8 +23,6 @@ https://nembientv.com/live/4b752eb9d8bdde/index.m3u8
 https://nembientv.com/live/f94ed3ece45a7a/index.m3u8
 #EXTINF:-1 tvg-id="63625d2a0078bd" tvg-name="23:30 01/01 Al Nassr vs Al Hilal [BLV X MEN]" tvg-logo="https://static.flashscore.com/res/image/data/GfvgLjwS-dr3R7wGl.png" group-title="Bóng Đá",23:30 01/01 Al Nassr vs Al Hilal [BLV X MEN]
 https://nembientv.com/live/63625d2a0078bd/index.m3u8
-#EXTINF:-1 tvg-id="717fadf0498671" tvg-name="06:00 31/12 Minnesota W vs Salt Lake W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/pnnq5Nh5-GAIMcwYc.png" group-title="Bóng Chuyền",06:00 31/12 Minnesota W vs Salt Lake W [BLV The Hulk]
-https://play.saigon8386.live/live_8e01a20967a65b5d/index.m3u8
 #EXTINF:-1 tvg-id="aad82606b91f5e" tvg-name="17:00 31/12 Hyundai E&C Hillstate W vs Expressway Co W [BLV The Hulk]" tvg-logo="https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png" group-title="Bóng Chuyền",17:00 31/12 Hyundai E&C Hillstate W vs Expressway Co W [BLV The Hulk]
 https://play.saigon8386.live/live_8e01a20967a65b5d/index.m3u8
 #EXTINF:-1 tvg-id="c27ac7ce42f4d0" tvg-name="12:00 01/01 KAL Jumbos vs Samsung Blue Fangs [BLV Wanda]" tvg-logo="https://static.flashscore.com/res/image/data/xY6qEOyS-t0SNv417.png" group-title="Bóng Chuyền",12:00 01/01 KAL Jumbos vs Samsung Blue Fangs [BLV Wanda]
